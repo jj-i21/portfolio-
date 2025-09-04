@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fagbemi John | Frontend Developer</title>
+  <style>
+    * { margin: 0; 
+	padding: 0;
+	box-sizing: border-box; }
+    body { 
+	font-family: 'Segoe UI', sans-serif;
+	background: #f9fafb;
+	color: #1f2937; }
+    a {
+	text-decoration: none; 
+	}
+
+    nav {
+      display: flex;
+	  justify-content: space-between;
+	  align-items: center;
+      padding: 20px 60px;
+	  position: fixed;
+	  width: 100%; top: 0; 
+      background: #fff;
+	  box-shadow: 0 2px 6px rgba(0,0,0,0.08); 
+	  z-index: 100;
+    }
+    nav h1 { font-size: 1.5rem;
+	font-weight: bold; 
+	color: #2563eb; }
+    nav ul { 
+	display: flex;
+	gap: 20px; 
+	list-style: none; }
+    nav ul li a {
+	color: #374151; 
+	font-weight: 500;
+	transition: color 0.3s; }
+    nav ul li a:hover { color: #2563eb; }
+
+    header {
+      background: linear-gradient(135deg, #2563eb, #4f46e5);
+      color: #fff; text-align: center;
+      padding: 140px 20px 100px;
+    }
+    header h2 { font-size: 2rem;
+	font-weight: 600; 
+	margin-bottom: 15px; 
+	}
+    header h1 { 
+	font-size: 3rem; 
+	font-weight: bold; 
+	margin-bottom: 20px; }
+    header p {
+	font-size: 1.2rem; 
+	max-width: 700px;
+	margin: 0 auto 30px; }
+    .hero-buttons a {
+      display: inline-block; 
+	  margin: 10px;
+      padding: 12px 24px;
+	  border-radius: 8px;
+	  font-weight: 500;
+      transition: background 0.3s;
+    }
+    .btn-primary { background: #fff; 
+	color: #2563eb; 
+	}
+    .btn-primary:hover {
+	background: #e5e7eb; 
+	}
+    .btn-outline {
+	border: 2px solid #fff; 
+	color: #fff; }
+    .btn-outline:hover { 
+	background: rgba(255,255,255,0.15);
+	}
+
+    section { 
+	padding: 90px 20px;
+	max-width: 1100px;
+	margin: auto; }
+    section h2 { 
+	text-align: center;
+	font-size: 2rem;
+	margin-bottom: 40px; 
+	color: #2563eb; 
+	}
+	
+    #about p { 
+	max-width: 800px;
+	margin: auto; font-size: 1.05rem; 
+	text-align: center;
+	color: #374151; 
+	}
+
+    .whatido {
+	display: flex;
+	flex-wrap: wrap; 
+	gap: 25px;
+	justify-content: center;
+	margin-top: 30px;
+	}
+    .card {
+      flex: 1 1 250px;
+	  background: #fff;
+	  padding: 25px;
+      border-radius: 12px; 
+	  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+    }
+    .card:hover { 
+      transform: translateY(-5px); 
+    }
+    .card h3 {
+       margin-bottom: 10px; color: #111;
+       }
+    .card p { 
+      font-size: 0.95rem; color: #555; 
+    }
+
+    .skills ul { display: flex; 
+      flex-wrap: wrap;
+       gap: 15px;
+        justify-content: center; 
+        margin-top: 20px; }
+    .skills li {
+      list-style: none; 
+      background: #e0e7ff;
+       color: #1e3a8a;
+      padding: 10px 20px; 
+      border-radius: 25px;
+       font-size: 0.95rem;
+    }
+
+    .projects {
+	display: grid;
+     gap: 25px; 
+	 }
+    .project {
+      background: #fff; 
+      padding: 20px; 
+	  border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+       transition: transform 0.3s;
+    }
+    .project:hover { 
+	transform: translateY(-5px); 
+	}
+    .project h3 { 
+	margin-bottom: 10px; 
+	}
+    .project p { 
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+	color: #555; 
+	}
+    .project a {
+      display: inline-block;
+       padding: 8px 15px; 
+       background: #2563eb;
+      color: #fff;
+       border-radius: 8px;
+        font-size: 0.9rem;
+    }
+    .project a:hover { 
+	background: #1e40af;
+	}
+
+
+    #contact p { 
+        text-align: center; 
+        margin: 10px 0; 
+        font-size: 1rem; 
+    }
+    #contact a { 
+        color: #2563eb; 
+        font-weight: 500; 
+    }
+    #contact a:hover { text-decoration: underline; }
+
+    #contact form {
+      max-width: 600px;
+      margin: 30px auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    #contact input, 
+    #contact textarea {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+    #contact button {
+      padding: 12px;
+      background: #2563eb;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    #contact button:hover {
+      background: #1e40af;
+    }
+
+    footer { background: #111827; 
+        color: #d1d5db; 
+        text-align: center; 
+        padding: 30px;
+        font-size: 0.9rem;
+        margin-top: 40px; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <h1>Fagbemi John</h1>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#whatido">What I Do</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  
+  <header>
+    <h2>Hello, I’m</h2>
+    <h1>Fagbemi John</h1>
+    <p>Frontend Developer passionate about crafting fast, responsive, and user-friendly web experiences.</p>
+    <div class="hero-buttons">
+      <a href="#contact" class="btn-primary">Hire Me</a>
+      <a href="#" class="btn-outline" download>Download CV</a>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a frontend developer who loves building clean, accessible, and engaging interfaces. With a strong foundation in web technologies, I focus on creating responsive designs, reusable components, and smooth interactions that delight users. I constantly learn new tools to improve my craft and deliver impactful projects.</p>
+  </section>
+
+
+  <section id="whatido">
+    <h2>What I Do</h2>
+    <div class="whatido">
+      <div class="card">
+        <h3>Responsive Design</h3>
+        <p>Building mobile-first, responsive websites that adapt seamlessly to all devices.</p>
+      </div>
+      <div class="card">
+        <h3>UI Components</h3>
+        <p>Creating reusable, maintainable, and scalable design systems for modern apps.</p>
+      </div>
+      <div class="card">
+        <h3>Performance</h3>
+        <p>Optimizing websites for speed, SEO, and smooth user experience.</p>
+      </div>
+      <div class="card">
+        <h3>Animations</h3>
+        <p>Adding subtle yet effective animations that make interfaces feel alive.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML & CSS</li>
+      <li>JavaScript</li>
+      <li>Responsive Design</li>
+      <li>Accessibility</li>
+      <li>Git & GitHub</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Portfolio Website</h3>
+        <p>A responsive personal portfolio showcasing my skills and projects.</p>
+        <a href="#">View Project</a>
+      </div>
+      <div class="project">
+        <h3>Todo App</h3>
+        <p>A task management app with local storage, built using JavaScript css and html.</p>
+        <a href="#">View Project</a>
+      </div>
+      <div class="project">
+        <h3>E-commerce UI</h3>
+        <p>A modern e-commerce prototype built with React and Tailwind CSS.</p>
+        <a href="#">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>You can reach me directly via email or connect with me on LinkedIn & GitHub.  
+    Or, just drop a message using the form below 👇</p>
+
+       <div class="contact-form">
+            <form id="contactForm">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name">
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email">
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Type your message..."></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </form>
+
+    <p>Email: <a href="#">fagbemijohn@gmail.com</a></p>
+    <p>LinkedIn: <a href="#">linkedin.com/in/fagbemijohn</a></p>
+    <p>GitHub: <a href="#">github.com/fagbemijohn</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Fagbemi John | All Rights Reserved</p>
+  </footer>
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+        e.preventDefault();
+        
+        let name = document.getElementById("name").value.trim();
+        let email = document.getElementById("email").value.trim();
+        let message = document.getElementById("message").value.trim();
+        
+        if(name === "" || email === "" || message === "") {
+            alert("Please fill in all fields.");
+            return;
+        }
+        
+        alert("Thank you! Your message has been sent.");
+        document.getElementById("contactForm").reset();
+    });
+    </script>
+
+</body>
+</html>
